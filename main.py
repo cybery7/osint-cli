@@ -122,10 +122,10 @@ def check_phone(number: str) -> None:
     formatted = phonenumbers.format_number(parsed, phonenumbers.PhoneNumberFormat.INTERNATIONAL)
 
     print(f"Raqam        : {formatted}")
-    print(f"Yaroqli      : {'Ha' if valid else 'Yo\u02bbq'}")
+    print(f"Yaroqli      : {'Ha' if valid else 'Yoʻq'}")
     print(f"Davlat kodi  : {region_code or 'nomaʼlum'}")
     print(f"Joylashuv    : {location or 'nomaʼlum'}")
-    print(f"Operator     : {operator or 'nomaʼlum (yoki portlangan raqam bo\u02bblishi mumkin)'}")
+    print(f"Operator     : {operator or 'nomaʼlum (yoki portlangan raqam boʻlishi mumkin)'}")
 
 
 def main() -> None:
