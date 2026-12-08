@@ -14,9 +14,9 @@ Boshqa odamlarning maxfiy ma'lumotini kuzatish uchun mo'ljallanmagan.
 import argparse
 import sys
 
-import requests
 import phonenumbers
-from phonenumbers import geocoder, carrier
+import requests
+from phonenumbers import carrier, geocoder
 
 USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64) osint-cli/1.0 (educational)"
 
