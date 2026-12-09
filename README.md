@@ -1,6 +1,6 @@
 # osint-cli
 
-[![CI & Security Scan](https://github.com/Aliakbar4k/osint-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/Aliakbar4k/osint-cli/actions/workflows/ci.yml)
+[![CI & Security Scan](https://github.com/cybery7/osint-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/cybery7/osint-cli/actions/workflows/ci.yml)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-22c55e?style=flat-square)](./LICENSE)
 
@@ -21,7 +21,7 @@ Linux va Windows terminali uchun yengil **OSINT CLI** vositasi (ta'lim va defens
 ## O'rnatish
 
 ```bash
-git clone https://github.com/Aliakbar4k/osint-cli.git
+git clone https://github.com/cybery7/osint-cli.git
 cd osint-cli
 python3 -m venv venv
 source venv/bin/activate  # Windows: venv\Scripts\activate
